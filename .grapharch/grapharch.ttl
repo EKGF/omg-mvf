@@ -18,9 +18,7 @@
 <urn:ekgf:omg-copies:umbrella> a ga:Umbrella ;
     dct:title "EKGF" ;
     ga:brandLogo ekgf:brand ;
-    ga:headerLink ekgf:about, ekgf:quadrants, ekgf:resources, ekgf:membership, ekgf:contact ;
-    ga:umbrellaMember ekgf:member-grapharch, ekgf:member-dprod, ekgf:member-triplify, ekgf:member-ekg-ontologies,
-        ekgf:member-method, ekgf:member-catalog, ekgf:member-maturity, ekgf:member-principles .
+    ga:headerLink ekgf:about, ekgf:quadrants, ekgf:resources, ekgf:membership, ekgf:contact .
 <urn:ekgf:omg-copies:footer> a ga:SiteFooter ;
     ga:footerGroup ekgf:footer-about, ekgf:footer-documentation, ekgf:footer-resources, ekgf:footer-connect ;
     ga:footerNote <urn:ekgf:omg-copies:note>, ekgf:footer-credits .
