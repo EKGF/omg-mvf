@@ -1,0 +1,10 @@
+# What scripts/check_copies.py needs to know about this set of copies.
+
+# Where the OMG publishes the originals.
+official = "https://www.omg.org/spec/MVF/"
+
+# Imports that are allowed to lead outside this repository. An entry that ends in "/" allows everything below it.
+outside = [
+    "https://www.omg.org/spec/Commons/",
+    "http://www.w3.org/2008/05/skos-xl",
+]

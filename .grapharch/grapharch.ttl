@@ -1,0 +1,35 @@
+# How GraphArch builds the website. The files of the OMG stay as they are: what we add about them is here.
+@prefix ga: <https://ekgf.org/ontology/grapharch#> .
+@prefix ekgf: <https://ekgf.org/ontology/grapharch/theme/ekgf#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+[] a ga:Project ;
+    dct:title "Multiple Vocabulary Facility (MVF)" ;
+    ga:publicationUrl <https://ekgf.org/omg-mvf/> ;
+    ga:theme <urn:ekgf:omg-copies:theme> ;
+    # A PDF would not say that this is a copy: the sentence below is only on the website.
+    ga:disableRenderer ga:TypstRenderer .
+
+# EKGF's style without the logo of the OMG, because this is not a website of the OMG.
+<urn:ekgf:omg-copies:theme> a ga:Theme ;
+    ga:baseTheme ga:EkgfTheme ;
+    ga:umbrella <urn:ekgf:omg-copies:umbrella> ;
+    ga:siteFooter <urn:ekgf:omg-copies:footer> .
+<urn:ekgf:omg-copies:umbrella> a ga:Umbrella ;
+    dct:title "EKGF" ;
+    ga:brandLogo ekgf:brand ;
+    ga:headerLink ekgf:about, ekgf:quadrants, ekgf:resources, ekgf:membership, ekgf:contact ;
+    ga:umbrellaMember ekgf:member-grapharch, ekgf:member-dprod, ekgf:member-triplify, ekgf:member-ekg-ontologies,
+        ekgf:member-method, ekgf:member-catalog, ekgf:member-maturity, ekgf:member-principles .
+<urn:ekgf:omg-copies:footer> a ga:SiteFooter ;
+    ga:footerGroup ekgf:footer-about, ekgf:footer-documentation, ekgf:footer-resources, ekgf:footer-connect ;
+    ga:footerNote <urn:ekgf:omg-copies:note>, ekgf:footer-credits .
+<urn:ekgf:omg-copies:note> ga:order 1 ;
+    dct:description "Convenience copy by EKGF. The official version of the Multiple Vocabulary Facility is published by the Object Management Group (OMG) at [omg.org/spec/MVF](https://www.omg.org/spec/MVF/)." .
+
+# The official file of each ontology.
+<http://www.omg.org/spec/MVF/AboutMVF/> dct:source <https://www.omg.org/spec/MVF/20251101/AboutMVF.rdf> .
+<https://www.omg.org/spec/MVF/ISO1087-TerminologyScience/> dct:source <https://www.omg.org/spec/MVF/20251101/ISO1087-TerminologyScience.rdf> .
+<https://www.omg.org/spec/MVF/ISO1087-VocabularyForTermsAndDefinitions/> dct:source <https://www.omg.org/spec/MVF/20251101/ISO1087-VocabularyForTermsAndDefinitions.rdf> .
+<https://www.omg.org/spec/MVF/MVFtoSKOSMapping/> dct:source <https://www.omg.org/spec/MVF/20251101/MVFtoSKOSMapping.rdf> .
+<https://www.omg.org/spec/MVF/MultipleVocabularyFacility/> dct:source <https://www.omg.org/spec/MVF/20251101/MultipleVocabularyFacility.rdf> .
