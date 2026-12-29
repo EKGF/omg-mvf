@@ -45,3 +45,7 @@
 # Family "Ontologies", described in https://github.com/EKGF/.github/blob/main/.grapharch/families.ttl
 <https://github.com/EKGF/omg-mvf> a artgov:Repository ;
     artgov:inFamily <urn:uuid:a6e4a9b9-ef39-49f6-bda4-f6bc52a34143> .
+
+# Build a specification of each ontology here too, with the banner that it is a copy.
+<urn:ekgf:omg-copies:overlay> a ga:SiteOverlay ;
+    ga:vendoredOntologies ga:Publish .
