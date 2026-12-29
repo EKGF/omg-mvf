@@ -42,6 +42,6 @@
 <https://www.omg.org/spec/MVF/MVFtoSKOSMapping/> dct:source <https://www.omg.org/spec/MVF/20251101/MVFtoSKOSMapping.rdf> .
 <https://www.omg.org/spec/MVF/MultipleVocabularyFacility/> dct:source <https://www.omg.org/spec/MVF/20251101/MultipleVocabularyFacility.rdf> .
 
-# Family "Multiple Vocabulary Facility (MVF)", described in https://github.com/EKGF/.github/blob/main/.grapharch/families.ttl
+# Family "Ontologies", described in https://github.com/EKGF/.github/blob/main/.grapharch/families.ttl
 <https://github.com/EKGF/omg-mvf> a artgov:Repository ;
-    artgov:inFamily <urn:uuid:ea4f9c82-189f-4131-9ce6-d6af907f0f4e> .
+    artgov:inFamily <urn:uuid:a6e4a9b9-ef39-49f6-bda4-f6bc52a34143> .
