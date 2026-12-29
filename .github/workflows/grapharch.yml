@@ -29,7 +29,8 @@ jobs:
       - name: Build the website
         env:
           GRAPHARCH: ${{ steps.grapharch.outputs.binary-path }}
-        run: '"$GRAPHARCH" build --offline --strict . --output output/grapharch'
+          GITHUB_TOKEN: ${{ github.token }}
+        run: '"$GRAPHARCH" build --strict . --output output/grapharch'
       - uses: actions/upload-pages-artifact@v5
         with:
           path: output/grapharch/site

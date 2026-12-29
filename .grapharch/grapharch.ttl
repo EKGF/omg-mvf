@@ -41,3 +41,7 @@
 <https://www.omg.org/spec/MVF/ISO1087-VocabularyForTermsAndDefinitions/> dct:source <https://www.omg.org/spec/MVF/20251101/ISO1087-VocabularyForTermsAndDefinitions.rdf> .
 <https://www.omg.org/spec/MVF/MVFtoSKOSMapping/> dct:source <https://www.omg.org/spec/MVF/20251101/MVFtoSKOSMapping.rdf> .
 <https://www.omg.org/spec/MVF/MultipleVocabularyFacility/> dct:source <https://www.omg.org/spec/MVF/20251101/MultipleVocabularyFacility.rdf> .
+
+# Family "Multiple Vocabulary Facility (MVF)", described in https://github.com/EKGF/.github/blob/main/.grapharch/families.ttl
+<https://github.com/EKGF/omg-mvf> a artgov:Repository ;
+    artgov:inFamily <urn:uuid:ea4f9c82-189f-4131-9ce6-d6af907f0f4e> .
