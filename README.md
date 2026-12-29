@@ -5,8 +5,9 @@ These are **convenience copies**. The Object Management Group (OMG) publishes th
 original, the original is right.
 
 We compared each copy with the copy that the Internet Archive saved from the OMG's address without a version date, and
-they are the same. We could not compare them with the files at the dated addresses in the table below: the OMG's website
-refuses programs, and the Internet Archive has no copies of those addresses.
+they are the same. The table below has the addresses with the version date. We also downloaded
+`MultipleVocabularyFacility.rdf` from there in a browser, and it is the same. We did not compare the other four with those
+addresses: the OMG's website refuses programs, and the Internet Archive has no copies of them.
 
 This is not an OMG repository. Please send corrections of the ontologies to the OMG, not here.
 
